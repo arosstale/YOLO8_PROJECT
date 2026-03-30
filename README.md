@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🤚 Hand Gesture Assistant for Bedridden Patients
 
 A real-time hand gesture detection system using Ultralytics YOLOv8 to assist patients who cannot verbally communicate their needs.
@@ -239,3 +240,7 @@ For issues with:
 ---
 
 **Made with ❤️ for patient care and assistance.**
+=======
+# YOLO8_PROJECT
+AI-Powered Hand Gesture Recognition for Bedridden Patient Monitoring and Assistance
+>>>>>>> 4755a2cc2161acccc1bc3f854ce573b01a25e041
